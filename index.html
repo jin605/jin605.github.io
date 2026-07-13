@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="김진혁 개발자 포트폴리오" />
+  <title>김진혁 | Portfolio</title>
+
+  <style>
+    :root {
+      --bg: #f7f7f8;
+      --card: #ffffff;
+      --text: #171717;
+      --muted: #666666;
+      --line: #e7e7e9;
+      --accent: #111111;
+      --max-width: 860px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        "Noto Sans KR",
+        "Apple SD Gothic Neo",
+        Arial,
+        sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 0 auto;
+      padding: 72px 0;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 48px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.04);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 7vw, 62px);
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+
+    .role {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 20px;
+      font-weight: 500;
+    }
+
+    .divider {
+      height: 1px;
+      margin: 40px 0;
+      background: var(--line);
+    }
+
+    .section-title {
+      margin: 0 0 18px;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .stack-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .stack-list li {
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fafafa;
+      font-size: 14px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      transition: transform 0.15s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+    }
+
+    .button.primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .button.secondary {
+      background: #ffffff;
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 28px 0;
+      }
+
+      .card {
+        padding: 30px 22px;
+        border-radius: 16px;
+      }
+
+      .role {
+        font-size: 17px;
+      }
+
+      .links {
+        flex-direction: column;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <section class="card">
+      <p class="eyebrow">Developer Portfolio</p>
+      <h1>김진혁</h1>
+      <p class="role">Software Engineer</p>
+
+      <div class="divider"></div>
+
+      <h2 class="section-title">Core Stack</h2>
+
+      <ul class="stack-list">
+        <li>Java</li>
+        <li>Spring Boot</li>
+        <li>Vue 3</li>
+        <li>React Native</li>
+        <li>Python</li>
+        <li>FastAPI</li>
+        <li>MariaDB</li>
+        <li>Redis</li>
+        <li>Docker</li>
+        <li>AWS</li>
+      </ul>
+
+      <div class="links">
+        <a
+          class="button primary"
+          href="./portfolio_jinhyuk.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          포트폴리오 PDF 보기
+        </a>
+
+        <a
+          class="button secondary"
+          href="https://github.com/jin605"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+
+        <a
+          class="button secondary"
+          href="https://dev987.tistory.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          개발 블로그
+        </a>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
